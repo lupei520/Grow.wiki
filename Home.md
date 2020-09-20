@@ -1,2 +1,1 @@
-Welcome to the Grow wiki!
-https://raw.githubusercontent.com/tesseract-ocr/tessdata/master/eng.traineddata
+https://raw.githubusercontent.com/tesseract-ocr/tessdata/master/chi_sim.traineddata
